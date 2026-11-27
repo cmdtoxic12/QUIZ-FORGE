@@ -3,6 +3,9 @@
 ## 2.3.0 — Theme, Library & PWA
 
 ### New
+- **Mobile-first shell**: no horizontal scroll, adaptive grids, safe-area padding
+- **Bottom navigation bar** on phones (Home / Library / My quizzes / Theme / Logout)
+- **Circular Install FAB** on mobile instead of full-width bar
 - **Floating PWA install button** on all pages — native prompt on Chrome/Edge/Android, guided steps for iOS Safari and desktop
 - **Light / dark theme toggle** with system preference detection and localStorage persistence
 - **Library search, difficulty filters, and sort** (newest / most played / title)

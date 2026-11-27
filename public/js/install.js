@@ -71,8 +71,9 @@
     fab.setAttribute("aria-label", "Install QuizForge app");
     fab.innerHTML = `
       <span class="pwa-fab-icon" aria-hidden="true">⬇</span>
-      <span class="pwa-fab-label">Install app</span>
+      <span class="pwa-fab-label">Install</span>
     `;
+    fab.title = "Install QuizForge app";
     fab.addEventListener("click", onFabClick);
     document.body.appendChild(fab);
 

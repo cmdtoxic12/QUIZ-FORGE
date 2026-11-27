@@ -366,4 +366,3 @@ async function loadRecent() {
 }
 
 loadRecent();
-                    
